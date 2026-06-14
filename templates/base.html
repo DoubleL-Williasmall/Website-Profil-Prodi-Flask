@@ -1,0 +1,26 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Website Profil Program Studi</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+      <div class="container">
+        <a class="navbar-brand" href="#"> Website Profil Program Studi </a>
+
+        <div class="ms-auto">
+          <a class="btn btn-light me-2" href="/">Home</a>
+          <a class="btn btn-light me-2" href="/profil">Profil</a>
+          <a class="btn btn-light me-2" href="/dosen">Dosen</a>
+          <a class="btn btn-light" href="/mahasiswa">Mahasiswa</a>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container mt-4">{% block content %} {% endblock %}</div>
+  </body>
+</html>

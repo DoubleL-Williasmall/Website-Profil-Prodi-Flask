@@ -1,0 +1,10 @@
+{% extends "base.html" %} {% block content %}
+
+<ul class="list-group">
+  <li class="list-group-item active">Daftar Dosen</li>
+  {% for item in dosen %}
+  <li class="list-group-item">{{ item.nama }} - {{ item.bidang }}</li>
+  {% endfor %}
+</ul>
+
+{% endblock %}

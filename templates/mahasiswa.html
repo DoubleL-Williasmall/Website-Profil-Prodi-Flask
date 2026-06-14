@@ -1,0 +1,50 @@
+{% extends "base.html" %} {% block content %}
+
+<div class="card shadow">
+  <div class="card-body">
+    <h2 class="mb-4">Daftar Mahasiswa</h2>
+
+    <table class="table table-bordered table-hover">
+      <thead class="table-primary">
+        <tr>
+          <th>No</th>
+          <th>Nama</th>
+          <th>Semester</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        {% for mhs in mahasiswa %}
+
+        <tr>
+          <td>{{ loop.index }}</td>
+
+          <td>{{ mhs.nama }}</td>
+
+          <td>{{ mhs.semester }}</td>
+
+          <td>
+            {% if mhs.status == "Aktif" %}
+
+            <span class="badge bg-success"> Aktif </span>
+
+            {% elif mhs.status == "Cuti" %}
+
+            <span class="badge bg-warning text-dark"> Cuti </span>
+
+            {% else %}
+
+            <span class="badge bg-secondary"> Tidak Aktif </span>
+
+            {% endif %}
+          </td>
+        </tr>
+
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+
+{% endblock %}
